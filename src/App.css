@@ -1,0 +1,49 @@
+.dashboard {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dashboard header h1 {
+  color: #2563eb;
+}
+
+.dashboard header p {
+  font-style: italic;
+}
+
+.exercise-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.exercise-buttons button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.exercise-buttons button:hover {
+  background-color: #1d4ed8;
+  color: rgb(184, 184, 20);
+}
+
+.exercise-container {
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  min-height: 200px;
+}
